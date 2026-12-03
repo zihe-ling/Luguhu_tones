@@ -4,3 +4,7 @@
 # Baidu Netdisk temp files & macOS
 *.baiduyun.uploading.cfg
 .DS_Store
+
+# Office lock files
+.~*
+~$*
